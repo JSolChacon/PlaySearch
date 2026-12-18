@@ -345,16 +345,10 @@ The project uses two SIG courses (DataCamp material): **Supervised Learning with
 - **R² of 0.23–0.38** means most of the difference in win rate is *not* explained by individual stats. The ranking is a well-founded indication, not the truth.
 - **Old data:** the dataset is from 24 September 2020 and contains career Premier League totals; players' current form is not included.
 - The model predicts on the same players it was trained on, so "Underrated" shows where a player differs from the pattern, not a prediction for the future.
-
-**Possible next steps**
-- Show a small "Why this ranking?" chart with the coefficients in the app.
-- Add more recent data or per-season data.
-- Try SHAP (XAI ch. 2) to explain the score of one specific player.
-
 ---
 
 ## Built with
 
 Python · pandas · scikit-learn · matplotlib · Jupyter · Streamlit
 
-*School project – HAN minor, Techniek, Blok 3.*
+* SIG assignmetn, Hogeschool Utrecht, Big Data & Desing, Blok 3.*
